@@ -1,0 +1,6 @@
+{
+  "Name": "Bot_Gestion_Incidentes",
+  "ProjectType": "Process",
+  "Description": "Bot para gestion de incidentes",
+  "MainFile": "Main.xaml"
+}
